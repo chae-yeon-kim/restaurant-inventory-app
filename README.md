@@ -2,7 +2,7 @@
 
 A small web app that tracks restaurant ingredients, deducts stock with every sale, and flags items to reorder.
 
-**Live demo:** [add your Streamlit link here]
+**Live demo:** https://cyk-inventory.streamlit.app/
 
 ## The problem
 
