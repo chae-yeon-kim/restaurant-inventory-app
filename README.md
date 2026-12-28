@@ -4,8 +4,6 @@ A small web app that tracks restaurant ingredients, deducts stock with every sal
 
 **Live demo:** https://cyk-inventory.streamlit.app/
 
-![Sales tab with ingredient check and profit preview](screenshots/sales.png)
-
 ## The problem
 
 Small restaurants often count stock by hand and find out too late that an ingredient has run out. This app links each menu item to its ingredients, so recording a sale updates the stock right away.
@@ -27,6 +25,10 @@ The demo opens with 22 sample ingredients and 6 menu items. All data is invented
 ### Restock and add items
 
 ![Forms to restock and add new items](screenshots/restock-and-add-item.png)
+
+### Sales
+
+![Sales tab with ingredient check and profit preview](screenshots/sales.png)
 
 ### Reports
 
